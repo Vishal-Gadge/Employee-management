@@ -1,0 +1,17 @@
+*{
+    background-color: aquamarine;
+    text-align: center;
+}
+
+.num1,.num2{
+    height: 30px;
+    width: 100px;
+    color: blueviolet;
+}
+
+button{
+    height: 40px;
+    width: 80px;
+    color: crimson;
+    border-radius: 50%;
+}
